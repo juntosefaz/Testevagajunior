@@ -22,6 +22,8 @@ A escolha do projeto, da identidade visual e das regras de negócio ficará a se
 
 - **Juntos Se Faz:** [https://www.juntosefaz.com.br/gateway](https://www.juntosefaz.com.br/gateway)
 - **Pagsmile:** [https://www.pagsmile.com/](https://www.pagsmile.com/)
+— **Stripe:** 
+[https://www.stripe.com/](https://www.stripe.com/)
 
 O candidato terá liberdade para escolher o gateway com o qual deseja trabalhar, devendo consultar a documentação disponibilizada pela respectiva plataforma e realizar a integração de forma autônoma.
 

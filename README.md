@@ -68,7 +68,6 @@ Os seguintes itens são opcionais, mas serão considerados positivamente durante
 
 - Autenticação de usuários.
 - Histórico de transações.
-- Integração com ambos os gateways.
 - Integração com webhooks, caso disponibilizados pelo gateway.
 - Testes automatizados.
 - Docker e Docker Compose.
